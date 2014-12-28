@@ -39,6 +39,8 @@ be run and your browser will automatically refresh with the new changes.
     gulp dev
     gulp serve
 
+The real UI is always in the `dist/` directory. Whenever you change a file, it is processed however it needs to be and then copied to the `dist/` directory. Whenever something in the `dist/` directory changes, the browser automatically refreshes.
+
 ## Option 2: For Production
 
 When deploying in production, we want to add a few steps like minifying javascript and CSS. This
@@ -46,3 +48,5 @@ option will create a tight and speedy UI.
 
     cd $CMACC_HOME/cmacc-ui/
     gulp prod
+
+The UI will be in the `dist/` folder. You can then copy the `dist/` directory to a web server.
