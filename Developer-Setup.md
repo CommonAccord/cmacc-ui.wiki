@@ -1,7 +1,7 @@
 # Prerequisites
 
 - [node.js](http://nodejs.org/): While the deployed version of the website doesn’t use node.js,
-  there are a lot of development tools that laverage node.js. For example, the node.js package
+  there are a lot of development tools that leverage node.js. For example, the node.js package
   manager (`npm`, which comes with node.js), handles downloading, organizing, and managing
   javascript libraries.
 
@@ -32,7 +32,7 @@ library/tool is added to the project or when a version number of any javascript 
 
 ## Option 1: For Development
 
-Use this option during local devolpment. Every time you save a file, the necessary gulp tasks will
+Use this option during local development. Every time you save a file, the necessary gulp tasks will
 be run and your browser will automatically refresh with the new changes.
 
     cd $CMACC_HOME/cmacc-ui/
