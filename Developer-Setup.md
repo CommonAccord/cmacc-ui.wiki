@@ -49,4 +49,4 @@ option will create a tight and speedy UI.
     cd $CMACC_HOME/cmacc-ui/
     gulp prod
 
-The UI will be in the `dist/` folder. You can then copy the `dist/` directory to a web server.
+The UI will be in the `dist/` directory. You can now copy the contents of `dist/` to a web server.
